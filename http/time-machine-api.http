@@ -1,0 +1,19 @@
+### Zaman Makinesi API Koleksiyonu
+# Temel URL: http://localhost:8080/api/v1/time-machine
+
+### Zaman Yolculuğu Yap
+POST http://localhost:8080/api/v1/time-machine
+Content-Type: application/json
+Accept: application/json
+
+{
+  "targetDateTime": "2050-05-12T09:30:00+03:00"
+}
+
+### Mevcut Sanal Zamanı Görüntüle
+GET http://localhost:8080/api/v1/time-machine
+Accept: application/json
+
+### Sanal Zamanı Sıfırla
+DELETE http://localhost:8080/api/v1/time-machine
+
